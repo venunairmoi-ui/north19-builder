@@ -2,7 +2,9 @@ import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const m3Sections = [
+type FeatureSection = { title: string; paragraphs: string[]; intro?: string; table?: boolean; note?: string };
+
+const m3Sections: FeatureSection[] = [
   {
     title: "3-way matching",
     paragraphs: [
@@ -41,7 +43,7 @@ const m3Sections = [
   },
 ];
 
-const recruitSections = [
+const recruitSections: FeatureSection[] = [
   { title: "The full hire pipeline", paragraphs: ["Candidates, positions, applications, interviews, offers, and compensation — manage the whole hire from first application to signed offer in one place."] },
   { title: "AI-assisted recruiting", paragraphs: ["Dedicated AI modules power the recruiting-specific work: semantic candidate-to-job matching, and automated resume parsing that pulls structured data out of whatever format a resume arrives in. Choose a local AI provider instead of a cloud one — a user-visible setting, not a hidden default — and that processing never has to leave your network."] },
   { title: "Built for how you actually hire", paragraphs: ["A public-facing careers page and offer flow, not just an internal admin tool — candidates apply and receive offers through pages you control. Interview scheduling, bulk import of candidates and positions, and posting straight to external job boards are all built in."] },
@@ -68,10 +70,10 @@ export function FeaturesPage({ product }: { product: "m3" | "recruitlite" }) {
       <div className="page-container feature-layout">
         <div className="feature-heading"><span className="item-number">{String(index + 1).padStart(2, "0")} / {String(sections.length).padStart(2, "0")}</span><h2>{section.title}</h2></div>
         <div className="feature-content">
-          {"intro" in section && section.intro && <p>{section.intro}</p>}
-          {"table" in section && section.table && <div className="connector-table-wrap"><table className="connector-table"><thead><tr><th scope="col">Connector</th><th scope="col">Fetch PO</th><th scope="col">List every PO</th><th scope="col">Write bill back</th></tr></thead><tbody>{connectors.map(row => <tr key={row[0]}>{row.map((cell, i) => i === 0 ? <th scope="row" key={i}>{cell}</th> : <td key={i}>{cell}</td>)}</tr>)}</tbody></table></div>}
+          {section.intro && <p>{section.intro}</p>}
+          {section.table && <div className="connector-table-wrap"><table className="connector-table"><thead><tr><th scope="col">Connector</th><th scope="col">Fetch PO</th><th scope="col">List every PO</th><th scope="col">Write bill back</th></tr></thead><tbody>{connectors.map(row => <tr key={row[0]}>{row.map((cell, i) => i === 0 ? <th scope="row" key={i}>{cell}</th> : <td key={i}>{cell}</td>)}</tr>)}</tbody></table></div>}
           {section.paragraphs.map(text => <p key={text}>{text}</p>)}
-          {"note" in section && section.note && <aside className="security-note feature-note"><span>NOTE</span><p>{section.note}</p></aside>}
+          {section.note && <aside className="security-note feature-note"><span>NOTE</span><p>{section.note}</p></aside>}
         </div>
       </div>
     </section>)}</div>
