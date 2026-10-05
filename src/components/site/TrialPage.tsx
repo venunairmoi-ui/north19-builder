@@ -104,7 +104,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
           <div className="detail-section"><h2>What to expect on install</h2><p>Windows 10 (build 19041 or later) or Windows 11, 8GB RAM, and 15–20GB of free disk space. The first build takes 15 minutes or more and needs an internet connection — after that, RecruitLite runs entirely on your own machine. No separate Docker Desktop install required — the installer handles that itself.</p></div>
           <div className="detail-section"><h2>What's included</h2><p>A 30-day CORE trial that starts automatically the moment you register your company — no separate activation step. Unlimited users during the trial, so your whole team can try it before you buy.</p></div>
         </>}
-        <div className="trial-cta-line"><Check size={19} /><span>Download now — no credit card, no call.</span><ArrowRight size={18} /></div>
+        <div className="trial-cta-line"><Check size={19} /><span>Request now — no credit card, no sales call.</span><ArrowRight size={18} /></div>
       </div>
       <TrialForm warning={trial.warning} kind={kind} />
     </section>
