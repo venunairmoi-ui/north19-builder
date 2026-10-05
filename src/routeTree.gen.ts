@@ -15,11 +15,13 @@ import { Route as M3RouteImport } from './routes/m3'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as RecruitliteRouteImport } from './routes/recruitlite'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as M3IndexRouteImport } from './routes/m3.index'
 import { Route as M3FaqRouteImport } from './routes/m3.faq'
 import { Route as M3FeaturesRouteImport } from './routes/m3.features'
 import { Route as M3PricingRouteImport } from './routes/m3.pricing'
 import { Route as M3SecurityRouteImport } from './routes/m3.security'
 import { Route as M3TrialRouteImport } from './routes/m3.trial'
+import { Route as RecruitliteIndexRouteImport } from './routes/recruitlite.index'
 import { Route as RecruitliteFaqRouteImport } from './routes/recruitlite.faq'
 import { Route as RecruitliteFeaturesRouteImport } from './routes/recruitlite.features'
 import { Route as RecruitlitePricingRouteImport } from './routes/recruitlite.pricing'
@@ -56,6 +58,11 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const M3IndexRoute = M3IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => M3Route,
+} as any)
 const M3FaqRoute = M3FaqRouteImport.update({
   id: '/faq',
   path: '/faq',
@@ -80,6 +87,11 @@ const M3TrialRoute = M3TrialRouteImport.update({
   id: '/trial',
   path: '/trial',
   getParentRoute: () => M3Route,
+} as any)
+const RecruitliteIndexRoute = RecruitliteIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => RecruitliteRoute,
 } as any)
 const RecruitliteFaqRoute = RecruitliteFaqRouteImport.update({
   id: '/faq',
@@ -124,13 +136,13 @@ export interface FileRoutesByFullPath {
   '/recruitlite/pricing': typeof RecruitlitePricingRoute
   '/recruitlite/security': typeof RecruitliteSecurityRoute
   '/recruitlite/trial': typeof RecruitliteTrialRoute
+  '/m3/': typeof M3IndexRoute
+  '/recruitlite/': typeof RecruitliteIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
-  '/m3': typeof M3RouteWithChildren
   '/privacy': typeof PrivacyRoute
-  '/recruitlite': typeof RecruitliteRouteWithChildren
   '/terms': typeof TermsRoute
   '/m3/faq': typeof M3FaqRoute
   '/m3/features': typeof M3FeaturesRoute
@@ -142,6 +154,8 @@ export interface FileRoutesByTo {
   '/recruitlite/pricing': typeof RecruitlitePricingRoute
   '/recruitlite/security': typeof RecruitliteSecurityRoute
   '/recruitlite/trial': typeof RecruitliteTrialRoute
+  '/m3': typeof M3IndexRoute
+  '/recruitlite': typeof RecruitliteIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -161,6 +175,8 @@ export interface FileRoutesById {
   '/recruitlite/pricing': typeof RecruitlitePricingRoute
   '/recruitlite/security': typeof RecruitliteSecurityRoute
   '/recruitlite/trial': typeof RecruitliteTrialRoute
+  '/m3/': typeof M3IndexRoute
+  '/recruitlite/': typeof RecruitliteIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -181,13 +197,13 @@ export interface FileRouteTypes {
     | '/recruitlite/pricing'
     | '/recruitlite/security'
     | '/recruitlite/trial'
+    | '/m3/'
+    | '/recruitlite/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/contact'
-    | '/m3'
     | '/privacy'
-    | '/recruitlite'
     | '/terms'
     | '/m3/faq'
     | '/m3/features'
@@ -199,6 +215,8 @@ export interface FileRouteTypes {
     | '/recruitlite/pricing'
     | '/recruitlite/security'
     | '/recruitlite/trial'
+    | '/m3'
+    | '/recruitlite'
   id:
     | '__root__'
     | '/'
@@ -217,6 +235,8 @@ export interface FileRouteTypes {
     | '/recruitlite/pricing'
     | '/recruitlite/security'
     | '/recruitlite/trial'
+    | '/m3/'
+    | '/recruitlite/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -272,6 +292,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/m3/': {
+      id: '/m3/'
+      path: '/'
+      fullPath: '/m3/'
+      preLoaderRoute: typeof M3IndexRouteImport
+      parentRoute: typeof M3Route
+    }
     '/m3/faq': {
       id: '/m3/faq'
       path: '/faq'
@@ -306,6 +333,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/m3/trial'
       preLoaderRoute: typeof M3TrialRouteImport
       parentRoute: typeof M3Route
+    }
+    '/recruitlite/': {
+      id: '/recruitlite/'
+      path: '/'
+      fullPath: '/recruitlite/'
+      preLoaderRoute: typeof RecruitliteIndexRouteImport
+      parentRoute: typeof RecruitliteRoute
     }
     '/recruitlite/faq': {
       id: '/recruitlite/faq'
@@ -351,6 +385,7 @@ interface M3RouteChildren {
   M3PricingRoute: typeof M3PricingRoute
   M3SecurityRoute: typeof M3SecurityRoute
   M3TrialRoute: typeof M3TrialRoute
+  M3IndexRoute: typeof M3IndexRoute
 }
 
 const M3RouteChildren: M3RouteChildren = {
@@ -359,6 +394,7 @@ const M3RouteChildren: M3RouteChildren = {
   M3PricingRoute: M3PricingRoute,
   M3SecurityRoute: M3SecurityRoute,
   M3TrialRoute: M3TrialRoute,
+  M3IndexRoute: M3IndexRoute,
 }
 
 const M3RouteWithChildren = M3Route._addFileChildren(M3RouteChildren)
@@ -369,6 +405,7 @@ interface RecruitliteRouteChildren {
   RecruitlitePricingRoute: typeof RecruitlitePricingRoute
   RecruitliteSecurityRoute: typeof RecruitliteSecurityRoute
   RecruitliteTrialRoute: typeof RecruitliteTrialRoute
+  RecruitliteIndexRoute: typeof RecruitliteIndexRoute
 }
 
 const RecruitliteRouteChildren: RecruitliteRouteChildren = {
@@ -377,6 +414,7 @@ const RecruitliteRouteChildren: RecruitliteRouteChildren = {
   RecruitlitePricingRoute: RecruitlitePricingRoute,
   RecruitliteSecurityRoute: RecruitliteSecurityRoute,
   RecruitliteTrialRoute: RecruitliteTrialRoute,
+  RecruitliteIndexRoute: RecruitliteIndexRoute,
 }
 
 const RecruitliteRouteWithChildren = RecruitliteRoute._addFileChildren(
