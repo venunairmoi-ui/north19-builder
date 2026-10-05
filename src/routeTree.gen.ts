@@ -10,33 +10,222 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as M3RouteImport } from './routes/m3'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as RecruitliteRouteImport } from './routes/recruitlite'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as M3FaqRouteImport } from './routes/m3.faq'
+import { Route as M3FeaturesRouteImport } from './routes/m3.features'
+import { Route as M3PricingRouteImport } from './routes/m3.pricing'
+import { Route as M3SecurityRouteImport } from './routes/m3.security'
+import { Route as M3TrialRouteImport } from './routes/m3.trial'
+import { Route as RecruitliteFaqRouteImport } from './routes/recruitlite.faq'
+import { Route as RecruitliteFeaturesRouteImport } from './routes/recruitlite.features'
+import { Route as RecruitlitePricingRouteImport } from './routes/recruitlite.pricing'
+import { Route as RecruitliteSecurityRouteImport } from './routes/recruitlite.security'
+import { Route as RecruitliteTrialRouteImport } from './routes/recruitlite.trial'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const M3Route = M3RouteImport.update({
+  id: '/m3',
+  path: '/m3',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RecruitliteRoute = RecruitliteRouteImport.update({
+  id: '/recruitlite',
+  path: '/recruitlite',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const M3FaqRoute = M3FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => M3Route,
+} as any)
+const M3FeaturesRoute = M3FeaturesRouteImport.update({
+  id: '/features',
+  path: '/features',
+  getParentRoute: () => M3Route,
+} as any)
+const M3PricingRoute = M3PricingRouteImport.update({
+  id: '/pricing',
+  path: '/pricing',
+  getParentRoute: () => M3Route,
+} as any)
+const M3SecurityRoute = M3SecurityRouteImport.update({
+  id: '/security',
+  path: '/security',
+  getParentRoute: () => M3Route,
+} as any)
+const M3TrialRoute = M3TrialRouteImport.update({
+  id: '/trial',
+  path: '/trial',
+  getParentRoute: () => M3Route,
+} as any)
+const RecruitliteFaqRoute = RecruitliteFaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => RecruitliteRoute,
+} as any)
+const RecruitliteFeaturesRoute = RecruitliteFeaturesRouteImport.update({
+  id: '/features',
+  path: '/features',
+  getParentRoute: () => RecruitliteRoute,
+} as any)
+const RecruitlitePricingRoute = RecruitlitePricingRouteImport.update({
+  id: '/pricing',
+  path: '/pricing',
+  getParentRoute: () => RecruitliteRoute,
+} as any)
+const RecruitliteSecurityRoute = RecruitliteSecurityRouteImport.update({
+  id: '/security',
+  path: '/security',
+  getParentRoute: () => RecruitliteRoute,
+} as any)
+const RecruitliteTrialRoute = RecruitliteTrialRouteImport.update({
+  id: '/trial',
+  path: '/trial',
+  getParentRoute: () => RecruitliteRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/m3': typeof M3RouteWithChildren
+  '/privacy': typeof PrivacyRoute
+  '/recruitlite': typeof RecruitliteRouteWithChildren
+  '/terms': typeof TermsRoute
+  '/m3/faq': typeof M3FaqRoute
+  '/m3/features': typeof M3FeaturesRoute
+  '/m3/pricing': typeof M3PricingRoute
+  '/m3/security': typeof M3SecurityRoute
+  '/m3/trial': typeof M3TrialRoute
+  '/recruitlite/faq': typeof RecruitliteFaqRoute
+  '/recruitlite/features': typeof RecruitliteFeaturesRoute
+  '/recruitlite/pricing': typeof RecruitlitePricingRoute
+  '/recruitlite/security': typeof RecruitliteSecurityRoute
+  '/recruitlite/trial': typeof RecruitliteTrialRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/m3': typeof M3RouteWithChildren
+  '/privacy': typeof PrivacyRoute
+  '/recruitlite': typeof RecruitliteRouteWithChildren
+  '/terms': typeof TermsRoute
+  '/m3/faq': typeof M3FaqRoute
+  '/m3/features': typeof M3FeaturesRoute
+  '/m3/pricing': typeof M3PricingRoute
+  '/m3/security': typeof M3SecurityRoute
+  '/m3/trial': typeof M3TrialRoute
+  '/recruitlite/faq': typeof RecruitliteFaqRoute
+  '/recruitlite/features': typeof RecruitliteFeaturesRoute
+  '/recruitlite/pricing': typeof RecruitlitePricingRoute
+  '/recruitlite/security': typeof RecruitliteSecurityRoute
+  '/recruitlite/trial': typeof RecruitliteTrialRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/m3': typeof M3RouteWithChildren
+  '/privacy': typeof PrivacyRoute
+  '/recruitlite': typeof RecruitliteRouteWithChildren
+  '/terms': typeof TermsRoute
+  '/m3/faq': typeof M3FaqRoute
+  '/m3/features': typeof M3FeaturesRoute
+  '/m3/pricing': typeof M3PricingRoute
+  '/m3/security': typeof M3SecurityRoute
+  '/m3/trial': typeof M3TrialRoute
+  '/recruitlite/faq': typeof RecruitliteFaqRoute
+  '/recruitlite/features': typeof RecruitliteFeaturesRoute
+  '/recruitlite/pricing': typeof RecruitlitePricingRoute
+  '/recruitlite/security': typeof RecruitliteSecurityRoute
+  '/recruitlite/trial': typeof RecruitliteTrialRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/contact'
+    | '/m3'
+    | '/privacy'
+    | '/recruitlite'
+    | '/terms'
+    | '/m3/faq'
+    | '/m3/features'
+    | '/m3/pricing'
+    | '/m3/security'
+    | '/m3/trial'
+    | '/recruitlite/faq'
+    | '/recruitlite/features'
+    | '/recruitlite/pricing'
+    | '/recruitlite/security'
+    | '/recruitlite/trial'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/contact'
+    | '/m3'
+    | '/privacy'
+    | '/recruitlite'
+    | '/terms'
+    | '/m3/faq'
+    | '/m3/features'
+    | '/m3/pricing'
+    | '/m3/security'
+    | '/m3/trial'
+    | '/recruitlite/faq'
+    | '/recruitlite/features'
+    | '/recruitlite/pricing'
+    | '/recruitlite/security'
+    | '/recruitlite/trial'
+  id:
+    | '__root__'
+    | '/'
+    | '/contact'
+    | '/m3'
+    | '/privacy'
+    | '/recruitlite'
+    | '/terms'
+    | '/m3/faq'
+    | '/m3/features'
+    | '/m3/pricing'
+    | '/m3/security'
+    | '/m3/trial'
+    | '/recruitlite/faq'
+    | '/recruitlite/features'
+    | '/recruitlite/pricing'
+    | '/recruitlite/security'
+    | '/recruitlite/trial'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ContactRoute: typeof ContactRoute
+  M3Route: typeof M3RouteWithChildren
+  PrivacyRoute: typeof PrivacyRoute
+  RecruitliteRoute: typeof RecruitliteRouteWithChildren
+  TermsRoute: typeof TermsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +237,159 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/m3': {
+      id: '/m3'
+      path: '/m3'
+      fullPath: '/m3'
+      preLoaderRoute: typeof M3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/recruitlite': {
+      id: '/recruitlite'
+      path: '/recruitlite'
+      fullPath: '/recruitlite'
+      preLoaderRoute: typeof RecruitliteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/m3/faq': {
+      id: '/m3/faq'
+      path: '/faq'
+      fullPath: '/m3/faq'
+      preLoaderRoute: typeof M3FaqRouteImport
+      parentRoute: typeof M3Route
+    }
+    '/m3/features': {
+      id: '/m3/features'
+      path: '/features'
+      fullPath: '/m3/features'
+      preLoaderRoute: typeof M3FeaturesRouteImport
+      parentRoute: typeof M3Route
+    }
+    '/m3/pricing': {
+      id: '/m3/pricing'
+      path: '/pricing'
+      fullPath: '/m3/pricing'
+      preLoaderRoute: typeof M3PricingRouteImport
+      parentRoute: typeof M3Route
+    }
+    '/m3/security': {
+      id: '/m3/security'
+      path: '/security'
+      fullPath: '/m3/security'
+      preLoaderRoute: typeof M3SecurityRouteImport
+      parentRoute: typeof M3Route
+    }
+    '/m3/trial': {
+      id: '/m3/trial'
+      path: '/trial'
+      fullPath: '/m3/trial'
+      preLoaderRoute: typeof M3TrialRouteImport
+      parentRoute: typeof M3Route
+    }
+    '/recruitlite/faq': {
+      id: '/recruitlite/faq'
+      path: '/faq'
+      fullPath: '/recruitlite/faq'
+      preLoaderRoute: typeof RecruitliteFaqRouteImport
+      parentRoute: typeof RecruitliteRoute
+    }
+    '/recruitlite/features': {
+      id: '/recruitlite/features'
+      path: '/features'
+      fullPath: '/recruitlite/features'
+      preLoaderRoute: typeof RecruitliteFeaturesRouteImport
+      parentRoute: typeof RecruitliteRoute
+    }
+    '/recruitlite/pricing': {
+      id: '/recruitlite/pricing'
+      path: '/pricing'
+      fullPath: '/recruitlite/pricing'
+      preLoaderRoute: typeof RecruitlitePricingRouteImport
+      parentRoute: typeof RecruitliteRoute
+    }
+    '/recruitlite/security': {
+      id: '/recruitlite/security'
+      path: '/security'
+      fullPath: '/recruitlite/security'
+      preLoaderRoute: typeof RecruitliteSecurityRouteImport
+      parentRoute: typeof RecruitliteRoute
+    }
+    '/recruitlite/trial': {
+      id: '/recruitlite/trial'
+      path: '/trial'
+      fullPath: '/recruitlite/trial'
+      preLoaderRoute: typeof RecruitliteTrialRouteImport
+      parentRoute: typeof RecruitliteRoute
+    }
   }
 }
 
+interface M3RouteChildren {
+  M3FaqRoute: typeof M3FaqRoute
+  M3FeaturesRoute: typeof M3FeaturesRoute
+  M3PricingRoute: typeof M3PricingRoute
+  M3SecurityRoute: typeof M3SecurityRoute
+  M3TrialRoute: typeof M3TrialRoute
+}
+
+const M3RouteChildren: M3RouteChildren = {
+  M3FaqRoute: M3FaqRoute,
+  M3FeaturesRoute: M3FeaturesRoute,
+  M3PricingRoute: M3PricingRoute,
+  M3SecurityRoute: M3SecurityRoute,
+  M3TrialRoute: M3TrialRoute,
+}
+
+const M3RouteWithChildren = M3Route._addFileChildren(M3RouteChildren)
+
+interface RecruitliteRouteChildren {
+  RecruitliteFaqRoute: typeof RecruitliteFaqRoute
+  RecruitliteFeaturesRoute: typeof RecruitliteFeaturesRoute
+  RecruitlitePricingRoute: typeof RecruitlitePricingRoute
+  RecruitliteSecurityRoute: typeof RecruitliteSecurityRoute
+  RecruitliteTrialRoute: typeof RecruitliteTrialRoute
+}
+
+const RecruitliteRouteChildren: RecruitliteRouteChildren = {
+  RecruitliteFaqRoute: RecruitliteFaqRoute,
+  RecruitliteFeaturesRoute: RecruitliteFeaturesRoute,
+  RecruitlitePricingRoute: RecruitlitePricingRoute,
+  RecruitliteSecurityRoute: RecruitliteSecurityRoute,
+  RecruitliteTrialRoute: RecruitliteTrialRoute,
+}
+
+const RecruitliteRouteWithChildren = RecruitliteRoute._addFileChildren(
+  RecruitliteRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ContactRoute: ContactRoute,
+  M3Route: M3RouteWithChildren,
+  PrivacyRoute: PrivacyRoute,
+  RecruitliteRoute: RecruitliteRouteWithChildren,
+  TermsRoute: TermsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
