@@ -32,7 +32,7 @@ export const submitTrialRequest = createServerFn({ method: "POST" })
       headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         from: process.env["TRIAL_FROM_EMAIL"] || "North19 Trials <onboarding@resend.dev>",
-        to: ["venunair.moi@gmail.com"],
+        to: [notifyEmail],
         reply_to: data.email,
         subject: `Trial request — ${product} — ${data.company}`,
         text: rows.map(([k, v]) => `${k}: ${v}`).join("\n"),
