@@ -265,6 +265,20 @@
 .pricing-details-recruit p + p { margin-top: 35px; }
 .pricing-cta-band { background: var(--secondary); }
 .pricing-cta-inner { padding-top: 55px; padding-bottom: 65px; }
+.faq-hero { padding-top: clamp(74px, 8vw, 118px); }
+.faq-hero h1 { max-width: 990px; font-size: clamp(48px, 6vw, 84px); line-height: 1.07; font-weight: 650; letter-spacing: -.05em; margin: 35px 0 0; text-wrap: balance; }
+.faq-band { border-top: 1px solid var(--border); }
+.faq-layout { padding-top: 27px; padding-bottom: 72px; }
+.faq-list { max-width: 1050px; border-top: 2px solid var(--primary); }
+.faq-item { border-bottom: 1px solid var(--border); }
+.faq-question { width: 100%; padding: 27px 10px 27px 0; gap: 23px; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.4; font-weight: 600; text-decoration: none; }
+.faq-question:hover { text-decoration: none; color: var(--primary); }
+.faq-question > span:nth-child(2) { flex: 1; }
+.faq-question svg { color: var(--primary); }
+.faq-answer { padding: 0 56px 30px 43px; color: var(--ink-soft); font-size: 16px; line-height: 1.75; }
+.faq-footer { border-top: 1px solid var(--border); padding-top: 53px; padding-bottom: 90px; }
+.faq-footer .inline-flex { min-height: 46px; padding-inline: 22px; }
+.placeholder-message { max-width: 750px; line-height: 1.65; color: var(--ink-soft); }
 @media (max-width: 900px) {
   .page-container, .site-header-inner, .footer-inner { width: min(100% - 48px, 1320px); }
   .site-header-inner { height: 74px; gap: 15px; }
@@ -360,5 +374,11 @@
   .pricing-tier h2 { margin-top: 19px; }
   .pricing-details { grid-template-columns: 1fr; gap: 30px; padding: 50px 0 65px; }
   .pricing-details > p, .pricing-details-recruit p { font-size: 19px; }
+  .faq-hero { padding-top: 66px; }
+  .faq-hero h1 { font-size: clamp(42px, 9vw, 62px); margin-top: 27px; overflow-wrap: anywhere; }
+  .faq-layout { padding-bottom: 50px; }
+  .faq-question { gap: 14px; padding: 23px 0; font-size: 17px; }
+  .faq-answer { padding: 0 20px 24px 34px; font-size: 15px; }
+  .faq-footer { padding-top: 46px; padding-bottom: 68px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *:before, *:after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
