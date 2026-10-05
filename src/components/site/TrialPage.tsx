@@ -26,8 +26,8 @@ function TrialForm({ warning }: { warning: string }) {
       <div className="field"><Label htmlFor="trial-email">Work email</Label><Input id="trial-email" name="email" type="email" autoComplete="email" /></div>
       <div className="field"><Label htmlFor="trial-company">Company</Label><Input id="trial-company" name="company" autoComplete="organization" /></div>
       <div className="field"><Label htmlFor="trial-team">Team size</Label><Input id="trial-team" name="teamSize" inputMode="numeric" /></div>
-      <Button type="submit" variant="site" size="download" disabled>Download the trial <ArrowDown size={17} /></Button>
       <p className="form-status">Coming soon</p>
+      <Button type="submit" variant="site" size="download" disabled>Download the trial <ArrowDown size={17} /></Button>
     </form>
     <div className="warning-panel" role="note">
       <div className="warning-title"><AlertTriangle size={19} strokeWidth={1.8} /><h2>Why Windows shows a warning</h2></div>
