@@ -15,7 +15,7 @@ const trials = {
   },
   recruitlite: {
     product: "RecruitLite",
-    headline: "Download North19 RecruitLite. Start hiring today.",
+    headline: "Request North19 RecruitLite. Start hiring today.",
     subhead: "Every CORE feature unlocked for 30 days, unlimited users. No sales call required.",
     warning: "You'll likely see a blue 'Windows protected your PC' screen the first time you run the installer — it isn't digitally code-signed yet, a cost we haven't taken on during early access. It doesn't mean anything is wrong with the software. To continue: click More info, then Run anyway.",
   },
