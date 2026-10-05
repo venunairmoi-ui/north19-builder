@@ -3,3 +3,6 @@
 - [x] Build M³ security page with supplied mechanisms and caveat.
 - [x] Build RecruitLite security page with supplied mechanisms.
 - [x] Verify all four pages on desktop and mobile.
+- [ ] Build M³ and RecruitLite features pages with supplied copy and caveats.
+- [ ] Build M³ and RecruitLite pricing pages without published prices.
+- [ ] Verify the four pages on desktop and mobile.
