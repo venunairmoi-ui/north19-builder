@@ -1,14 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PlaceholderPage } from "@/components/site/PlaceholderPage";
+import { PricingPage } from "@/components/site/PricingPage";
 
 export const Route = createFileRoute("/recruitlite/pricing")({
   head: () => ({ meta: [
     { title: "RecruitLite Pricing — North19" },
-    { name: "description", content: "Pricing for North19 RecruitLite. Full content coming soon." },
+    { name: "description", content: "Priced by active users, not features held hostage behind a tier. Try the full product first; talk pricing after." },
     { property: "og:title", content: "RecruitLite Pricing — North19" },
-    { property: "og:description", content: "Pricing for North19 RecruitLite. Full content coming soon." },
+    { property: "og:description", content: "Priced by active users, not features held hostage behind a tier. Try the full product first; talk pricing after." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
-  component: () => <PlaceholderPage title="North19 RecruitLite — Pricing" product="recruitlite" />,
 });
