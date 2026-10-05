@@ -177,6 +177,10 @@
 .trial-form button { margin-top: 4px; }
 .trial-form button:disabled { opacity: .63; }
 .form-status { margin: -9px 0 0; text-align: center; font-size: 12px; color: var(--muted-foreground); }
+.field-error, .form-error { margin: 4px 0 0; font-size: 13px; color: var(--destructive); }
+.form-error { margin: 0; text-align: center; }
+.trial-success { flex-direction: row; align-items: flex-start; gap: 12px; color: var(--primary); }
+.trial-success p { margin: 0; color: var(--foreground); line-height: 1.55; }
 .warning-panel { background: var(--caution); padding: 24px 26px 27px; border-top: 1px solid var(--border); color: var(--caution-ink); }
 .warning-title { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
 .warning-title h2 { font-size: 14px; font-weight: 750; margin: 0; }
