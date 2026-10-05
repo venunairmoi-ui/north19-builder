@@ -9,7 +9,7 @@ import { submitTrialRequest } from "@/lib/trial-request.functions";
 const trials = {
   m3: {
     product: "M³",
-    headline: "Download North19 M³. Start matching invoices today.",
+    headline: "Request North19 M³. Start matching invoices today.",
     subhead: "Every feature unlocked for 30 days or 100 invoices, whichever comes first. No sales call required.",
     warning: "You'll likely see a blue 'Windows protected your PC' screen the first time you run the installer. That's because it isn't digitally code-signed yet — a security certificate that costs several hundred dollars a year, which we haven't taken on during early access. It's not a sign anything is wrong with the software. To continue: click More info, then Run anyway.",
   },
