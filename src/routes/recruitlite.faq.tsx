@@ -1,14 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PlaceholderPage } from "@/components/site/PlaceholderPage";
+import { FaqPage } from "@/components/site/FaqPage";
 
 export const Route = createFileRoute("/recruitlite/faq")({
   head: () => ({ meta: [
     { title: "RecruitLite FAQ — North19" },
-    { name: "description", content: "Faq for North19 RecruitLite. Full content coming soon." },
+    { name: "description", content: "Answers about North19 RecruitLite installation, candidate data, trial users, and licensed seats." },
     { property: "og:title", content: "RecruitLite FAQ — North19" },
-    { property: "og:description", content: "Faq for North19 RecruitLite. Full content coming soon." },
+    { property: "og:description", content: "Answers about North19 RecruitLite installation, candidate data, trial users, and licensed seats." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
-  component: () => <PlaceholderPage title="North19 RecruitLite — Faq" product="recruitlite" />,
+  component: () => <FaqPage product="recruitlite" />,
 });

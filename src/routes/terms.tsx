@@ -3,12 +3,12 @@ import { PlaceholderPage } from "@/components/site/PlaceholderPage";
 
 export const Route = createFileRoute("/terms")({
   head: () => ({ meta: [
-    { title: "Terms — North19" },
-    { name: "description", content: "North19 Terms. Content pending." },
-    { property: "og:title", content: "Terms — North19" },
-    { property: "og:description", content: "North19 Terms. Content pending." },
+    { title: "Terms of Service — North19" },
+    { name: "description", content: "North19's terms of service are pending domain and business registration." },
+    { property: "og:title", content: "Terms of Service — North19" },
+    { property: "og:description", content: "North19's terms of service are pending domain and business registration." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
-  component: () => <PlaceholderPage title="Terms" legal />,
+  component: () => <PlaceholderPage title="Terms of Service" body="This page is pending. North19's terms of service will be published here once our domain and business registration are finalized." />,
 });
