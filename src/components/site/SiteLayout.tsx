@@ -47,7 +47,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
             <div><span className="footer-heading">North19</span><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link><Link to="/contact">Contact</Link></div>
           </div>
         </div>
-        <div className="footer-bottom"><span>Mumbai, India</span><a href="mailto:venunair.moi@gmail.com">venunair.moi@gmail.com</a></div>
+        <div className="footer-bottom"><span className="footer-entity">North19 Technologies</span><span aria-hidden="true" className="footer-bottom-sep">·</span><span>Mumbai, India</span><span aria-hidden="true" className="footer-bottom-sep">·</span><a href="mailto:venunair.moi@gmail.com">venunair.moi@gmail.com</a></div>
       </div>
     </footer>
   </div>;
