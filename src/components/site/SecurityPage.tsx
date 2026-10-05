@@ -66,7 +66,7 @@ export function SecurityPage({ product }: { product: "m3" | "recruitlite" }) {
       <div className="eyebrow"><span className="eyebrow-rule" /> 03 / 03</div>
       <p className="security-closing-line">{page.closing}</p>
       {product === "m3" && <aside className="security-note"><span>NOTE / E-INVOICE CHECK</span><p>{content.m3.caveat}</p></aside>}
-      <Button variant="site" asChild><Link to={page.trial}>Download the trial <ArrowUpRight aria-hidden="true" /></Link></Button>
+      <Button variant="site" asChild><Link to={page.trial}>Request the trial <ArrowUpRight aria-hidden="true" /></Link></Button>
     </div></section>
   </>;
 }

@@ -77,6 +77,6 @@ export function FeaturesPage({ product }: { product: "m3" | "recruitlite" }) {
         </div>
       </div>
     </section>)}</div>
-    <div className="feature-footer page-container"><Button variant="site" asChild><Link to={product === "m3" ? "/m3/trial" : "/recruitlite/trial"}>Download the trial <ArrowUpRight aria-hidden="true" /></Link></Button></div>
+    <div className="feature-footer page-container"><Button variant="site" asChild><Link to={product === "m3" ? "/m3/trial" : "/recruitlite/trial"}>Request the trial <ArrowUpRight aria-hidden="true" /></Link></Button></div>
   </>;
 }

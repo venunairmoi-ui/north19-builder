@@ -57,7 +57,7 @@ export function ProductLanding({ product }: ProductLandingProps) {
       <h1>{page.title}</h1>
       <p className="product-lede">{page.intro}</p>
       <div className="product-hero-actions">
-        <Button variant="site" asChild><Link to={page.trial}>Download the trial <ArrowUpRight aria-hidden="true" /></Link></Button>
+        <Button variant="site" asChild><Link to={page.trial}>Request the trial <ArrowUpRight aria-hidden="true" /></Link></Button>
         <Link to={page.features} className="product-inline-link">See all features <ArrowRight size={17} aria-hidden="true" /></Link>
         <Link to={page.security} className="product-inline-link">Security <ArrowRight size={17} aria-hidden="true" /></Link>
       </div>
@@ -76,7 +76,7 @@ export function ProductLanding({ product }: ProductLandingProps) {
     {product === "m3" && <section className="local-ai-band"><div className="page-container local-ai-inner"><span className="eyebrow"><span className="eyebrow-rule" /> LOCAL AI</span><p>{content.m3.callout}</p></div></section>}
     <section className="product-end"><div className="page-container product-end-inner">
       <div className="eyebrow"><span className="eyebrow-rule" /> 03 / 03</div>
-      <div className="product-end-links"><Button variant="site" asChild><Link to={page.trial}>Download the trial <ArrowUpRight aria-hidden="true" /></Link></Button><Link to={page.features} className="product-inline-link">See all features <ArrowRight size={17} aria-hidden="true" /></Link><Link to={page.security} className="product-inline-link">Security <ArrowRight size={17} aria-hidden="true" /></Link></div>
+      <div className="product-end-links"><Button variant="site" asChild><Link to={page.trial}>Request the trial <ArrowUpRight aria-hidden="true" /></Link></Button><Link to={page.features} className="product-inline-link">See all features <ArrowRight size={17} aria-hidden="true" /></Link><Link to={page.security} className="product-inline-link">Security <ArrowRight size={17} aria-hidden="true" /></Link></div>
     </div></section>
   </>;
 }

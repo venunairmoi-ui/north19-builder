@@ -26,7 +26,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
             <Link to={links.pricing} activeProps={{ className: "active" }}>Pricing</Link>
             <Link to={links.faq} activeProps={{ className: "active" }}>FAQ</Link>
           </nav>
-          <Button variant="site" asChild><Link to={links.trial}>Download the trial <ArrowUpRight aria-hidden="true" /></Link></Button>
+          <Button variant="site" asChild><Link to={links.trial}>Request the trial <ArrowUpRight aria-hidden="true" /></Link></Button>
         </>}
       </div>
       {links && <nav className="mobile-product-nav" aria-label={`${name} navigation`}>
