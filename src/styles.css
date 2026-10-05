@@ -104,6 +104,7 @@
 .footer-links a { font-size: 13px; color: var(--primary-foreground); opacity: .78; }
 .footer-links a:hover { opacity: 1; text-decoration: underline; }
 .footer-bottom { border-top: 1px solid color-mix(in oklch, var(--primary-foreground) 19%, transparent); padding-top: 24px; display: flex; justify-content: space-between; gap: 20px; font-size: 11px; opacity: .55; }
+.footer-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .eyebrow { display: flex; align-items: center; gap: 12px; color: var(--primary); font-weight: 700; font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
 .eyebrow-rule { display: inline-block; width: 24px; height: 2px; background: var(--copper); flex: none; }
 .home-hero { padding-top: clamp(72px, 10vw, 144px); }
