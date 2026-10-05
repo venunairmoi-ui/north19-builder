@@ -3,9 +3,9 @@ import { PlaceholderPage } from "@/components/site/PlaceholderPage";
 
 export const Route = createFileRoute("/recruitlite/features")({
   head: () => ({ meta: [
-    { title: "North19 RecruitLite — Features — North19" },
+    { title: "RecruitLite Features — North19" },
     { name: "description", content: "Features for North19 RecruitLite. Full content coming soon." },
-    { property: "og:title", content: "North19 RecruitLite — Features — North19" },
+    { property: "og:title", content: "RecruitLite Features — North19" },
     { property: "og:description", content: "Features for North19 RecruitLite. Full content coming soon." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
