@@ -10,4 +10,5 @@ export const Route = createFileRoute("/recruitlite/pricing")({
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
+  component: () => <PricingPage product="recruitlite" />,
 });
