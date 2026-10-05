@@ -1,0 +1,5 @@
+- [ ] Build M³ landing page with supplied copy and links.
+- [ ] Build RecruitLite landing page with supplied copy and links.
+- [ ] Build M³ security page with supplied mechanisms and caveat.
+- [ ] Build RecruitLite security page with supplied mechanisms.
+- [ ] Verify all four pages on desktop and mobile.
