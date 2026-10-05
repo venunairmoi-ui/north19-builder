@@ -40,6 +40,6 @@ export function FaqPage({ product }: { product: "m3" | "recruitlite" }) {
         </Accordion>
       </div>
     </section>
-    <div className="faq-footer page-container"><Button variant="site" asChild><Link to={product === "m3" ? "/m3/trial" : "/recruitlite/trial"}>Download the trial <ArrowUpRight aria-hidden="true" /></Link></Button></div>
+    <div className="faq-footer page-container"><Button variant="site" asChild><Link to={product === "m3" ? "/m3/trial" : "/recruitlite/trial"}>Request the trial <ArrowUpRight aria-hidden="true" /></Link></Button></div>
   </>;
 }
