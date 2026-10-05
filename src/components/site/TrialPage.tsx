@@ -1,7 +1,10 @@
-import { AlertTriangle, ArrowDown, ArrowRight, Check, MonitorDown, Server, Laptop } from "lucide-react";
+import { useState } from "react";
+import { useServerFn } from "@tanstack/react-start";
+import { AlertTriangle, ArrowRight, Check, Loader2, MonitorDown, Server, Laptop } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { submitTrialRequest } from "@/lib/trial-request.functions";
 
 const trials = {
   m3: {
@@ -18,17 +21,62 @@ const trials = {
   },
 };
 
-function TrialForm({ warning }: { warning: string }) {
+type Fields = { name: string; email: string; company: string; teamSize: string };
+const empty: Fields = { name: "", email: "", company: "", teamSize: "" };
+
+function validate(f: Fields) {
+  const e: Partial<Record<keyof Fields, string>> = {};
+  if (!f.name.trim()) e.name = "Please enter your name.";
+  if (!f.email.trim()) e.email = "Please enter your work email.";
+  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) e.email = "Please enter a valid email address.";
+  if (!f.company.trim()) e.company = "Please enter your company.";
+  if (!f.teamSize.trim()) e.teamSize = "Please enter your team size.";
+  return e;
+}
+
+function TrialForm({ warning, kind }: { warning: string; kind: "m3" | "recruitlite" }) {
+  const send = useServerFn(submitTrialRequest);
+  const [fields, setFields] = useState<Fields>(empty);
+  const [errors, setErrors] = useState<Partial<Record<keyof Fields, string>>>({});
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+
+  const set = (k: keyof Fields) => (ev: React.ChangeEvent<HTMLInputElement>) => setFields({ ...fields, [k]: ev.target.value });
+
+  async function onSubmit(event: React.FormEvent) {
+    event.preventDefault();
+    const e = validate(fields);
+    setErrors(e);
+    if (Object.keys(e).length) return;
+    setStatus("sending");
+    try {
+      await send({ data: { product: kind, ...fields } });
+      setStatus("sent");
+    } catch {
+      setStatus("error");
+    }
+  }
+
+  const field = (k: keyof Fields, label: string, props: React.InputHTMLAttributes<HTMLInputElement>) => <div className="field">
+    <Label htmlFor={`trial-${k}`}>{label}</Label>
+    <Input id={`trial-${k}`} name={k} value={fields[k]} onChange={set(k)} aria-invalid={!!errors[k]} aria-describedby={errors[k] ? `trial-${k}-err` : undefined} disabled={status === "sending"} {...props} />
+    {errors[k] && <p id={`trial-${k}-err`} className="field-error">{errors[k]}</p>}
+  </div>;
+
   return <div className="trial-form-column">
-    <div className="trial-form-head"><span className="form-icon"><MonitorDown size={22} strokeWidth={1.7} /></span><span>Get the installer</span></div>
-    <form className="trial-form" onSubmit={(event) => event.preventDefault()}>
-      <div className="field"><Label htmlFor="trial-name">Name</Label><Input id="trial-name" name="name" autoComplete="name" /></div>
-      <div className="field"><Label htmlFor="trial-email">Work email</Label><Input id="trial-email" name="email" type="email" autoComplete="email" /></div>
-      <div className="field"><Label htmlFor="trial-company">Company</Label><Input id="trial-company" name="company" autoComplete="organization" /></div>
-      <div className="field"><Label htmlFor="trial-team">Team size</Label><Input id="trial-team" name="teamSize" inputMode="numeric" /></div>
-      <p className="form-status">Coming soon</p>
-      <Button type="submit" variant="site" size="download" disabled>Download the trial <ArrowDown size={17} /></Button>
-    </form>
+    <div className="trial-form-head"><span className="form-icon"><MonitorDown size={22} strokeWidth={1.7} /></span><span>Request the installer</span></div>
+    {status === "sent" ? <div className="trial-form trial-success" role="status">
+      <Check size={22} />
+      <p><strong>Thanks — we've got your request.</strong> We'll email the download link to {fields.email} within one business day.</p>
+    </div> : <form className="trial-form" onSubmit={onSubmit} noValidate>
+      {field("name", "Name", { autoComplete: "name" })}
+      {field("email", "Work email", { type: "email", autoComplete: "email" })}
+      {field("company", "Company", { autoComplete: "organization" })}
+      {field("teamSize", "Team size", { inputMode: "numeric" })}
+      {status === "error" && <p className="form-error" role="alert">We couldn't send your request. Please try again in a moment.</p>}
+      <Button type="submit" variant="site" size="download" disabled={status === "sending"}>
+        {status === "sending" ? <>Sending… <Loader2 size={17} className="animate-spin" /></> : <>Request the trial <ArrowRight size={17} /></>}
+      </Button>
+    </form>}
     <div className="warning-panel" role="note">
       <div className="warning-title"><AlertTriangle size={19} strokeWidth={1.8} /><h2>Why Windows shows a warning</h2></div>
       <p>{warning}</p>

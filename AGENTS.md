@@ -10,5 +10,5 @@
 <!-- LOVABLE:END -->
 
 - Use TanStack Router file routes for every public page and a shared SiteLayout in the root route; this keeps navigation and page metadata consistent on the fixed stack.
-- Keep product trial forms presentational and their download buttons disabled until real installer files are supplied; this avoids implying a download exists.
+- Trial forms are lead capture only: a server function emails each submission via Resend (RESEND_API_KEY secret) with no database storage, and no installer download is offered until real files exist; this keeps the flow honest.
 - Keep the two product FAQs in a shared presentation component with separate product copy; this prevents their distinct seat policies from being conflated.
