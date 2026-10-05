@@ -10,7 +10,7 @@ const questions = {
     { question: "Can our own IT team install this without us?", answer: "Yes. A two-field setup wizard (admin email, optional AI key) is the entire configuration step. Docker Desktop installs automatically on Windows if it isn't already there." },
     { question: "What if we outgrow our 3 seats, or the trial ends?", answer: "A 10-day grace period covers seat overages — nothing breaks immediately. After the trial, it's seat-based perpetual licensing." },
     { question: "Does this replace our ERP?", answer: "No — M³ is a matching layer that connects to the ERP you already use (Odoo, Zoho Books, Tally, or a generic REST API), or Excel/CSV if you don't run one at all." },
-    { question: "Why does Windows show a security warning when I install it?", answer: "Our installer isn't code-signed yet — that's a paid certificate we haven't taken on during early access, not a sign anything's wrong. Click \"More info,\" then \"Run anyway.\" Full details are on the download page." },
+    { question: "Why does Windows show a security warning when I install it?", answer: "Our installer isn't code-signed yet — that's a paid certificate we haven't taken on during early access, not a sign anything's wrong. Click \"More info,\" then \"Run anyway.\" Full details are on the trial page." },
   ],
   recruitlite: [
     { question: "Where does candidate data actually go?", answer: "Nowhere but your own server. RecruitLite is on-prem by design — there's no cloud tenant your candidates' resumes and compensation data could sit in." },
