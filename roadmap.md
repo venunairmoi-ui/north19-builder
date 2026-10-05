@@ -6,3 +6,5 @@
 - [x] Build M³ and RecruitLite features pages with supplied copy and caveats.
 - [x] Build M³ and RecruitLite pricing pages without published prices.
 - [x] Verify the four pages on desktop and mobile.
+- [ ] Build and verify both FAQ pages with their distinct seat policies.
+- [ ] Replace Privacy, Terms, and Contact placeholders with supplied notices and verify footer links.

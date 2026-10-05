@@ -3,12 +3,12 @@ import { PlaceholderPage } from "@/components/site/PlaceholderPage";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({ meta: [
-    { title: "Privacy — North19" },
-    { name: "description", content: "North19 Privacy. Content pending." },
-    { property: "og:title", content: "Privacy — North19" },
-    { property: "og:description", content: "North19 Privacy. Content pending." },
+    { title: "Privacy Policy — North19" },
+    { name: "description", content: "North19's privacy policy is pending domain and business registration." },
+    { property: "og:title", content: "Privacy Policy — North19" },
+    { property: "og:description", content: "North19's privacy policy is pending domain and business registration." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
-  component: () => <PlaceholderPage title="Privacy" legal />,
+  component: () => <PlaceholderPage title="Privacy Policy" body="This page is pending. North19's privacy policy will be published here once our domain and business registration are finalized. In the meantime, if you have a privacy question, please reach out via the Contact page." />,
 });
