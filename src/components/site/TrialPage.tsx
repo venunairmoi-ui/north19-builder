@@ -106,7 +106,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
         </>}
         <div className="trial-cta-line"><Check size={19} /><span>Download now — no credit card, no call.</span><ArrowRight size={18} /></div>
       </div>
-      <TrialForm warning={trial.warning} />
+      <TrialForm warning={trial.warning} kind={kind} />
     </section>
   </>;
 }
