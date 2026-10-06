@@ -10,6 +10,9 @@ export function PricingPage({ product }: { product: "m3" | "recruitlite" }) {
         <div className="eyebrow">
           <span className="eyebrow-rule" /> {isM3 ? "M³" : "RECRUITLITE AI"} / PRICING
         </div>
+        <div className="pricing-index" aria-hidden="true">
+          {isM3 ? "M³" : "RL"}
+        </div>
         <h1>
           {isM3 ? "Three tiers. No published numbers. No surprises." : "Seat-based licensing. No published numbers."}
         </h1>
