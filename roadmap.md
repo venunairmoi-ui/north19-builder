@@ -8,3 +8,6 @@
 - [x] Verify the four pages on desktop and mobile.
 - [x] Build and verify both FAQ pages with their distinct seat policies.
 - [x] Replace Privacy, Terms, and Contact placeholders with supplied notices and verify footer links.
+- [x] Redesign the homepage with the dark infrastructure hero, screenshot-ready product cards, and fact-chip trust band.
+- [x] Rename the full RecruitLite product name to North19 RecruitLite AI across site copy, navigation, forms, email labels, and metadata.
+- [x] Verify the redesigned homepage at desktop and mobile sizes with clean links, no overflow, and no console errors.
