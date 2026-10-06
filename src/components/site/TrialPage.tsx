@@ -183,7 +183,35 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                     <Laptop size={23} strokeWidth={1.6} />
                     <div>
                       <h3>Personal edition</h3>
-                      <p>Single-user, SQLite, laptop-friendly. Same installer, same two-field setup.</p></div></div></div><Button variant="outline" size="download" disabled className="download-action"><Download size={17} aria-hidden="true" /> Download installer — coming soon</Button><div className="edition-list download-docs"><div className="edition"><FileText size={23} strokeWidth={1.6} /><div><h3>Minimum requirements</h3><p>What your server or laptop needs before you install — OS, RAM, disk space, and Docker prerequisites.</p><Button variant="outline" size="download" disabled className="download-action"><Download size={17} aria-hidden="true" /> Download PDF — coming soon</Button></div></div><div className="edition"><BookOpen size={23} strokeWidth={1.6} /><div><h3>User manual</h3><p>Setup wizard walkthrough, ERP connector configuration, and day-to-day matching workflow.</p><Button variant="outline" size="download" disabled className="download-action"><Download size={17} aria-hidden="true" /> Download PDF — coming soon</Button></div></div></div></div>
+                      <p>Single-user, SQLite, laptop-friendly. Same installer, same two-field setup.</p>
+                    </div>
+                  </div>
+                </div>
+                <Button variant="outline" size="download" disabled className="download-action">
+                  <Download size={17} aria-hidden="true" /> Download installer — coming soon
+                </Button>
+                <div className="edition-list download-docs">
+                  <div className="edition">
+                    <FileText size={23} strokeWidth={1.6} />
+                    <div>
+                      <h3>Minimum requirements</h3>
+                      <p>
+                        What your server or laptop needs before you install — OS, RAM, disk space, and Docker
+                        prerequisites.
+                      </p>
+                      <Button variant="outline" size="download" disabled className="download-action">
+                        <Download size={17} aria-hidden="true" /> Download PDF — coming soon
+                      </Button>
+                    </div>
+                  </div>
+                  <div className="edition">
+                    <BookOpen size={23} strokeWidth={1.6} />
+                    <div>
+                      <h3>User manual</h3>
+                      <p>Setup wizard walkthrough, ERP connector configuration, and day-to-day matching workflow.</p>
+                      <Button variant="outline" size="download" disabled className="download-action">
+                        <Download size={17} aria-hidden="true" /> Download PDF — coming soon
+                      </Button>
                     </div>
                   </div>
                 </div>
