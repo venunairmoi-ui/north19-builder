@@ -62,8 +62,8 @@ export function FeaturesPage({ product }: { product: "m3" | "recruitlite" }) {
   const sections = product === "m3" ? m3Sections : recruitSections;
   return <>
     <section className="feature-hero page-container">
-      <div className="eyebrow"><span className="eyebrow-rule" /> NORTH19 {product === "m3" ? "M³" : "RECRUITLITE"} / FEATURES</div>
-      <h1>{product === "m3" ? "North19 M³ — Features" : "North19 RecruitLite — Features"}</h1>
+      <div className="eyebrow"><span className="eyebrow-rule" /> NORTH19 {product === "m3" ? "M³" : "RECRUITLITE AI"} / FEATURES</div>
+      <h1>{product === "m3" ? "North19 M³ — Features" : "North19 RecruitLite AI — Features"}</h1>
       <div className="section-baseline"><span>01 / {String(sections.length).padStart(2, "0")}</span><span>FEATURES</span></div>
     </section>
     <div className="feature-sections">{sections.map((section, index) => <section className="feature-section" key={section.title}>

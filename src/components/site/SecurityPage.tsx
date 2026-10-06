@@ -25,7 +25,7 @@ const content = {
     trial: "/m3/trial" as const,
   },
   recruitlite: {
-    label: "NORTH19 RECRUITLITE / SECURITY",
+    label: "NORTH19 RECRUITLITE AI / SECURITY",
     title: "Candidate data stays on your infrastructure.",
     intro: "Resumes, compensation details, interview notes — recruitment data is some of the most sensitive data a company holds. RecruitLite keeps it on servers you control, not a shared cloud tenant.",
     body: [

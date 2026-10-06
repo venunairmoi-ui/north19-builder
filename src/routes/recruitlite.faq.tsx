@@ -3,10 +3,10 @@ import { FaqPage } from "@/components/site/FaqPage";
 
 export const Route = createFileRoute("/recruitlite/faq")({
   head: () => ({ meta: [
-    { title: "RecruitLite FAQ — North19" },
-    { name: "description", content: "Answers about North19 RecruitLite installation, candidate data, trial users, and licensed seats." },
-    { property: "og:title", content: "RecruitLite FAQ — North19" },
-    { property: "og:description", content: "Answers about North19 RecruitLite installation, candidate data, trial users, and licensed seats." },
+    { title: "RecruitLite AI FAQ — North19" },
+    { name: "description", content: "Answers about North19 RecruitLite AI installation, candidate data, trial users, and licensed seats." },
+    { property: "og:title", content: "RecruitLite AI FAQ — North19" },
+    { property: "og:description", content: "Answers about North19 RecruitLite AI installation, candidate data, trial users, and licensed seats." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),

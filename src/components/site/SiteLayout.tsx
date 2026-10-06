@@ -6,7 +6,7 @@ import { BrandMark } from "./BrandMark";
 export function SiteLayout({ children }: { children: React.ReactNode }) {
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   const product = pathname === "/m3" || pathname.startsWith("/m3/") ? "m3" : pathname === "/recruitlite" || pathname.startsWith("/recruitlite/") ? "recruitlite" : null;
-  const name = product === "m3" ? "M³" : "RecruitLite";
+  const name = product === "m3" ? "M³" : "RecruitLite AI";
   const links = product === "m3" ? {
     home: "/m3" as const, features: "/m3/features" as const, security: "/m3/security" as const, pricing: "/m3/pricing" as const, faq: "/m3/faq" as const, trial: "/m3/trial" as const,
   } : product === "recruitlite" ? {
@@ -43,7 +43,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
         <div className="footer-top">
           <div className="footer-identity"><BrandMark /><p>Software you own, not software you rent.</p></div>
           <div className="footer-links">
-            <div><span className="footer-heading">Products</span><Link to="/m3">North19 M³</Link><Link to="/recruitlite">North19 RecruitLite</Link></div>
+            <div><span className="footer-heading">Products</span><Link to="/m3">North19 M³</Link><Link to="/recruitlite">North19 RecruitLite AI</Link></div>
             <div><span className="footer-heading">North19</span><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link><Link to="/contact">Contact</Link></div>
           </div>
         </div>

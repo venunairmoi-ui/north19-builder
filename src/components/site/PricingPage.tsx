@@ -6,7 +6,7 @@ export function PricingPage({ product }: { product: "m3" | "recruitlite" }) {
   const isM3 = product === "m3";
   return <>
     <section className="pricing-hero page-container">
-      <div className="eyebrow"><span className="eyebrow-rule" /> NORTH19 {isM3 ? "M³" : "RECRUITLITE"} / PRICING</div>
+      <div className="eyebrow"><span className="eyebrow-rule" /> NORTH19 {isM3 ? "M³" : "RECRUITLITE AI"} / PRICING</div>
       <h1>{isM3 ? "Three tiers. No published numbers. No surprises." : "Seat-based licensing. No published numbers."}</h1>
       <p>{isM3 ? "Pricing is a conversation, not a page — every SME's invoice volume and seat count is different. Try the full product first; talk pricing after." : "Priced by active users, not features held hostage behind a tier. Try the full product first; talk pricing after."}</p>
       <div className="section-baseline"><span>01 / 02</span><span>{isM3 ? "LICENSING OPTIONS" : "ACTIVE USERS"}</span></div>
