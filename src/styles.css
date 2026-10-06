@@ -728,6 +728,9 @@
   margin: 0 0 8px;
   font-weight: 700;
 }
+.download-action {
+  margin-top: 10px;
+}
 .trial-cta-line {
   color: var(--primary);
   display: flex;
