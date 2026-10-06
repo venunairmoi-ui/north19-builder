@@ -166,7 +166,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
           {kind === "m3" ? (
             <>
               <div className="detail-section">
-                <h2>Choose your install</h2>
+                <h2>Download a trial</h2>
                 <div className="edition-list">
                   <div className="edition">
                     <Server size={23} strokeWidth={1.6} />
@@ -206,7 +206,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
           ) : (
             <>
               <div className="detail-section">
-                <h2>What to expect on install</h2>
+                <h2>Download a trial</h2>
                 <p>
                   Windows 10 (build 19041 or later) or Windows 11, 8GB RAM, and 15–20GB of free disk space. The first
                   build takes 15 minutes or more and needs an internet connection — after that, RecruitLite runs
@@ -225,7 +225,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
           )}
           <div className="trial-cta-line">
             <Check size={19} />
-            <span>Request now — no credit card, no sales call.</span>
+            <span>Free to download — no request required. Want a demo instead?</span>
             <ArrowRight size={18} />
           </div>
         </div>
