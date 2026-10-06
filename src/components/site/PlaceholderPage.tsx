@@ -21,7 +21,7 @@ export function PlaceholderPage({
       <p className="placeholder-message">{body ?? "Full content coming soon"}</p>
       {product && (
         <Link className="text-link" to={product === "m3" ? "/m3/trial" : "/recruitlite/trial"}>
-          Request the trial <ArrowUpRight size={18} />
+          Request a demo <ArrowUpRight size={18} />
         </Link>
       )}
       <div className="placeholder-bottom">
