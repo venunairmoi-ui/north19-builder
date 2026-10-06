@@ -65,9 +65,10 @@ function HomePage() {
                 </span>
                 <span>LIVE WORKSPACE</span>
               </div>
-              <div className="screenshot-placeholder screenshot-placeholder-m3">
-                <span>Screenshot pending</span>
-              </div>
+              <div
+                className="screenshot-placeholder screenshot-placeholder-m3"
+                style={{ backgroundImage: "url(/m3_live.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}
+              ></div>
             </div>
             <div className="tile-copy">
               <span className="product-tag">INVOICE MATCHING</span>
@@ -88,9 +89,10 @@ function HomePage() {
                 </span>
                 <span>LIVE WORKSPACE</span>
               </div>
-              <div className="screenshot-placeholder screenshot-placeholder-recruit">
-                <span>Screenshot pending</span>
-              </div>
+              <div
+                className="screenshot-placeholder screenshot-placeholder-recruit"
+                style={{ backgroundImage: "url(/rec_live.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}
+              ></div>
             </div>
             <div className="tile-copy">
               <span className="product-tag">HIRING</span>
