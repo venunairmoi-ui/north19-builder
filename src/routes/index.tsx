@@ -32,7 +32,7 @@ function HomePage() {
           <div className="home-hero-grid" aria-hidden="true" />
           <div className="home-hero-content">
             <div className="home-brand-row">
-              <BrandMark />
+              <BrandMark compact />
             </div>
             <div className="home-eyebrow">
               <span /> NORTH19 / ON-PREMISE SOFTWARE
