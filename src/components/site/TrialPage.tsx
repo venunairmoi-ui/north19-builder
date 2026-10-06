@@ -1,6 +1,17 @@
 import { useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
-import { AlertTriangle, ArrowRight, Check, Loader2, MonitorDown, Server, Laptop } from "lucide-react";
+import {
+  AlertTriangle,
+  ArrowRight,
+  Check,
+  Loader2,
+  MonitorDown,
+  Server,
+  Laptop,
+  Download,
+  FileText,
+  BookOpen,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -9,15 +20,16 @@ import { submitTrialRequest } from "@/lib/trial-request.functions";
 const trials = {
   m3: {
     product: "M³",
-    headline: "Request M³. Start matching invoices today.",
-    subhead: "Every feature unlocked for 30 days or 100 invoices, whichever comes first. No sales call required.",
+    headline: "Download M³. Start matching invoices today.",
+    subhead:
+      "Free for 30 days or 100 invoices, whichever comes first — every feature unlocked, no sales call required to get started.",
     warning:
       "You'll likely see a blue 'Windows protected your PC' screen the first time you run the installer. That's because it isn't digitally code-signed yet — a security certificate that costs several hundred dollars a year, which we haven't taken on during early access. It's not a sign anything is wrong with the software. To continue: click More info, then Run anyway.",
   },
   recruitlite: {
     product: "RecruitLite AI",
-    headline: "Request RecruitLite AI. Start hiring today.",
-    subhead: "Every CORE feature unlocked for 30 days, unlimited users. No sales call required.",
+    headline: "Download RecruitLite AI. Start hiring today.",
+    subhead: "Free for 30 days, every CORE feature unlocked, unlimited users — no sales call required to get started.",
     warning:
       "You'll likely see a blue 'Windows protected your PC' screen the first time you run the installer — it isn't digitally code-signed yet, a cost we haven't taken on during early access. It doesn't mean anything is wrong with the software. To continue: click More info, then Run anyway.",
   },
