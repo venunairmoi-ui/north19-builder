@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 export function PlaceholderPage({ title, product, body }: { title: string; product?: "m3" | "recruitlite"; body?: string }) {
-  const productName = product === "m3" ? "North19 M³" : "North19 RecruitLite";
+  const productName = product === "m3" ? "North19 M³" : "North19 RecruitLite AI";
   return <div className="placeholder-page page-container">
     <div className="eyebrow"><span className="eyebrow-rule" />{product ? productName : "North19"}</div>
     <h1>{title}</h1>

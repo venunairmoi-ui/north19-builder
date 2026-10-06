@@ -21,7 +21,7 @@ export const submitTrialRequest = createServerFn({ method: "POST" })
     // missing RESEND_API_KEY case rather than emailing a hardcoded address.
     const notifyEmail = process.env["TRIAL_NOTIFY_EMAIL"];
     if (!notifyEmail) throw new Error("Notification email is not configured.");
-    const product = data.product === "m3" ? "M³" : "RecruitLite";
+    const product = data.product === "m3" ? "M³" : "RecruitLite AI";
     const timestamp = new Date().toISOString();
     const rows: [string, string][] = [
       ["Product", product], ["Name", data.name], ["Work email", data.email],

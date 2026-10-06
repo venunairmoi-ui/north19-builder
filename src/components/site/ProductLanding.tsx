@@ -29,7 +29,7 @@ const content = {
     security: "/m3/security" as const,
   },
   recruitlite: {
-    label: "NORTH19 RECRUITLITE / RECRUITMENT",
+    label: "NORTH19 RECRUITLITE AI / RECRUITMENT",
     title: "An ATS that keeps candidate data on your own servers.",
     intro: "Run the full hire pipeline — sourcing to offer — without putting resumes and compensation data in someone else's cloud.",
     outcomes: [

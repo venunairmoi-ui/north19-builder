@@ -23,7 +23,7 @@ const questions = {
 };
 
 export function FaqPage({ product }: { product: "m3" | "recruitlite" }) {
-  const name = product === "m3" ? "M³" : "RecruitLite";
+  const name = product === "m3" ? "M³" : "RecruitLite AI";
   return <>
     <section className="faq-hero page-container">
       <div className="eyebrow"><span className="eyebrow-rule" /> NORTH19 {name.toUpperCase()} / FAQ</div>

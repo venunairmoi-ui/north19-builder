@@ -17,7 +17,7 @@ export const Route = createFileRoute("/contact")({
     <p className="placeholder-message">We're based in Mumbai, India. For now, reach us directly at <a className="contact-mail" href="mailto:venunair.moi@gmail.com">venunair.moi@gmail.com</a>, or use the trial request forms — we follow up on every submission. Full registered business details will be published here once domain and business registration are complete.</p>
     <Link className="text-link" to="/m3/trial">Request the M³ trial <ArrowUpRight size={18} /></Link>
     <div style={{ height: 14 }} />
-    <Link className="text-link" to="/recruitlite/trial">Request the RecruitLite trial <ArrowUpRight size={18} /></Link>
+    <Link className="text-link" to="/recruitlite/trial">Request the RecruitLite AI trial <ArrowUpRight size={18} /></Link>
     <div className="placeholder-bottom"><Link to="/"><ArrowLeft size={17} /> Back to North19</Link></div>
   </div>,
 });

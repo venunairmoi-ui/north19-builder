@@ -3,9 +3,9 @@ import { ProductLanding } from "@/components/site/ProductLanding";
 
 export const Route = createFileRoute("/recruitlite/")({
   head: () => ({ meta: [
-    { title: "North19 RecruitLite — Candidate data on your own servers" },
+    { title: "North19 RecruitLite AI — Candidate data on your own servers" },
     { name: "description", content: "Run the full hire pipeline — sourcing to offer — without putting resumes and compensation data in someone else's cloud." },
-    { property: "og:title", content: "North19 RecruitLite — Candidate data on your own servers" },
+    { property: "og:title", content: "North19 RecruitLite AI — Candidate data on your own servers" },
     { property: "og:description", content: "Run the full hire pipeline — sourcing to offer — without putting resumes and compensation data in someone else's cloud." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
