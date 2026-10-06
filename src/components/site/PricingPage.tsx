@@ -88,7 +88,7 @@ export function PricingPage({ product }: { product: "m3" | "recruitlite" }) {
         <div className="page-container pricing-cta-inner">
           <Button variant="site" asChild>
             <Link to={isM3 ? "/m3/trial" : "/recruitlite/trial"}>
-              Request the trial <ArrowUpRight aria-hidden="true" />
+              Request a demo <ArrowUpRight aria-hidden="true" />
             </Link>
           </Button>
         </div>
