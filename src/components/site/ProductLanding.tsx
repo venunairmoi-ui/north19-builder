@@ -72,7 +72,7 @@ export function ProductLanding({ product }: ProductLandingProps) {
         <div className="product-hero-actions">
           <Button variant="site" asChild>
             <Link to={page.trial}>
-              Request the trial <ArrowUpRight aria-hidden="true" />
+              Request a demo <ArrowUpRight aria-hidden="true" />
             </Link>
           </Button>
           <Link to={page.features} className="product-inline-link">
@@ -146,7 +146,7 @@ export function ProductLanding({ product }: ProductLandingProps) {
           <div className="product-end-links">
             <Button variant="site" asChild>
               <Link to={page.trial}>
-                Request the trial <ArrowUpRight aria-hidden="true" />
+                Request a demo <ArrowUpRight aria-hidden="true" />
               </Link>
             </Button>
             <Link to={page.features} className="product-inline-link">
