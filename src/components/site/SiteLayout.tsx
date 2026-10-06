@@ -62,7 +62,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
               </nav>
               <Button variant="site" asChild>
                 <Link to={links.trial}>
-                  Request the trial <ArrowUpRight aria-hidden="true" />
+                  Request a demo <ArrowUpRight aria-hidden="true" />
                 </Link>
               </Button>
             </>
