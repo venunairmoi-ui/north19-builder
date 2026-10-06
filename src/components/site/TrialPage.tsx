@@ -98,14 +98,14 @@ function TrialForm({ warning, kind }: { warning: string; kind: "m3" | "recruitli
         <span className="form-icon">
           <MonitorDown size={22} strokeWidth={1.7} />
         </span>
-        <span>Request the installer</span>
+        <span>Request a demo</span>
       </div>
       {status === "sent" ? (
         <div className="trial-form trial-success" role="status">
           <Check size={22} />
           <p>
-            <strong>Thanks — we've got your request.</strong> We'll email the download link to {fields.email} within one
-            business day.
+            <strong>Thanks — we've got your request.</strong> We'll be in touch at {fields.email} to schedule your demo
+            within one business day.
           </p>
         </div>
       ) : (
@@ -126,7 +126,7 @@ function TrialForm({ warning, kind }: { warning: string; kind: "m3" | "recruitli
               </>
             ) : (
               <>
-                Request the trial <ArrowRight size={17} />
+                Request a demo <ArrowRight size={17} />
               </>
             )}
           </Button>
@@ -149,7 +149,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
     <>
       <section className="trial-intro page-container">
         <div className="eyebrow">
-          <span className="eyebrow-rule" /> {trial.product.toUpperCase()} / TRIAL
+          <span className="eyebrow-rule" /> {trial.product.toUpperCase()} / DOWNLOAD
         </div>
         <div className="trial-title-row">
           <div>
