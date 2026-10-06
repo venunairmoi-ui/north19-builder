@@ -423,3 +423,5 @@
   .faq-footer { padding-top: 46px; padding-bottom: 68px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *:before, *:after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+
+/* preview rebuild trigger — no visual effect */
