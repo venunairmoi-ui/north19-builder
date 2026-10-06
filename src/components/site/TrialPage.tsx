@@ -241,6 +241,33 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                   entirely on your own machine. No separate Docker Desktop install required — the installer handles that
                   itself.
                 </p>
+                <Button variant="outline" size="download" disabled className="download-action">
+                  <Download size={17} aria-hidden="true" /> Download installer — coming soon
+                </Button>
+                <div className="edition-list download-docs">
+                  <div className="edition">
+                    <FileText size={23} strokeWidth={1.6} />
+                    <div>
+                      <h3>Minimum requirements</h3>
+                      <p>
+                        Windows 10/11, 8GB RAM, 15–20GB free disk space, and an internet connection for the first build.
+                      </p>
+                      <Button variant="outline" size="download" disabled className="download-action">
+                        <Download size={17} aria-hidden="true" /> Download PDF — coming soon
+                      </Button>
+                    </div>
+                  </div>
+                  <div className="edition">
+                    <BookOpen size={23} strokeWidth={1.6} />
+                    <div>
+                      <h3>User manual</h3>
+                      <p>Company registration, CORE feature walkthrough, and day-to-day hiring workflow.</p>
+                      <Button variant="outline" size="download" disabled className="download-action">
+                        <Download size={17} aria-hidden="true" /> Download PDF — coming soon
+                      </Button>
+                    </div>
+                  </div>
+                </div>
               </div>
               <div className="detail-section">
                 <h2>What's included</h2>
