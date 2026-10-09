@@ -631,11 +631,6 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.contact-trial-links {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
 .placeholder-bottom {
   border-top: 1px solid var(--border);
   margin-top: 100px;
@@ -709,6 +704,23 @@
   font-size: 15px;
   margin: 0;
 }
+.download-panel {
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 28px 26px 0;
+}
+.download-panel > .edition-list.download-docs {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+.download-panel > p {
+  margin: 0 0 19px;
+}
+.download-panel > .warning-panel {
+  margin: 28px -26px 0;
+  padding-bottom: 27px;
+}
 .edition-list {
   display: flex;
   flex-direction: column;
@@ -742,8 +754,16 @@
 .trial-cta-line svg:last-child {
   margin-left: auto;
 }
-.trial-form-column {
+.trial-form-wrap {
   align-self: start;
+}
+.trial-form-heading {
+  font-size: 23px;
+  letter-spacing: -0.03em;
+  margin: 0 0 19px;
+  font-weight: 650;
+}
+.trial-form-column {
   border: 1px solid var(--border);
   background: var(--card);
 }
@@ -784,6 +804,20 @@
   border-radius: 2px;
   background: var(--background);
   box-shadow: none;
+}
+.field textarea {
+  min-height: 110px;
+  padding: 10px 13px;
+  border-radius: 2px;
+  background: var(--background);
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+.contact-form-wrap {
+  max-width: 480px;
+  margin: 28px 0 48px;
 }
 .trial-form button {
   margin-top: 4px;
@@ -1268,9 +1302,6 @@
   margin: 0;
   max-width: 890px;
 }
-.pricing-hero {
-  overflow: hidden;
-}
 .pricing-hero .section-baseline {
   clear: both;
 }
@@ -1541,7 +1572,7 @@
     padding-top: 42px;
     padding-bottom: 75px;
   }
-  .trial-form-column {
+  .trial-form-wrap {
     grid-row: 1;
   }
   .placeholder-page {

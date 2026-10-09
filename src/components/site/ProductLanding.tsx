@@ -32,7 +32,7 @@ const content = {
       "Approved invoices write back to your ERP — fully automatic for Zoho Books, match-and-confirm for Tally, Odoo, and Generic REST.",
     ],
     callout:
-      "Run the AI extraction on a local model — Ollama, LM Studio, or vLLM — and invoice data never leaves your network. For an SME wary of sending vendor bank details to a third-party cloud, that's the deciding factor.",
+      "Run the AI extraction on a local model — Ollama, LM Studio, or vLLM — and invoice data never leaves your network. For an SME wary of sending vendor bank details to a third-party cloud, that's the deciding factor. Prefer a hosted provider instead? Gemini, GPT, and Claude are all there too — the choice is yours, switchable anytime from Settings.",
     trial: "/m3/trial" as const,
     features: "/m3/features" as const,
     security: "/m3/security" as const,

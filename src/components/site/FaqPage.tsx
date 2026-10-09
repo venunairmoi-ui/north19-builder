@@ -8,7 +8,7 @@ const questions = {
     {
       question: "Is our data safe if this isn't a cloud product?",
       answer:
-        "That's the point — M³ runs on your own server or laptop, behind your existing firewall. Point the AI reading step at a local model and invoice data never has to leave your network at all.",
+        "That's the point — M³ runs on your own server or laptop, behind your existing firewall. Point the AI reading step at a local model and invoice data never has to leave your network at all — or use a hosted provider like Gemini, GPT, or Claude if you'd rather not run your own model. Either way, it's your choice, switchable anytime.",
     },
     {
       question: "What happens if North19 stops operating as a business?",
@@ -59,12 +59,12 @@ const questions = {
     {
       question: "What if we outgrow our licensed seat count?",
       answer:
-        "Deactivate a user to free up a seat, or contact us to add more. It's a straightforward cap once a paid license is active (5-seat minimum) — there's no grace-period countdown, but the trial itself has no cap at all.",
+        "Deactivate a user to free up a seat, or contact us and we'll add more. Once a paid license is active your seat count holds at what you've licensed (5-seat minimum) — there's no grace-period buffer, so it's worth leaving a little headroom when you choose your count. The trial itself has no cap at all.",
     },
     {
       question: "Why does Windows show a security warning when I install it?",
       answer:
-        'Same reason as M³ — the installer isn\'t code-signed yet, a cost we haven\'t taken on during early access. Click "More info," then "Run anyway."',
+        'The installer isn\'t code-signed yet — a paid certificate we haven\'t taken on during early access, not a sign anything\'s wrong. Click "More info," then "Run anyway."',
     },
   ],
 };

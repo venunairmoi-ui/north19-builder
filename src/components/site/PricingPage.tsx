@@ -78,8 +78,9 @@ export function PricingPage({ product }: { product: "m3" | "recruitlite" }) {
               Contact us for your quote.
             </p>
             <p>
-              If you outgrow your seats: deactivate a user to free one up, or contact us to add more. It's a
-              straightforward cap once a paid license is active — not a grace-period countdown.
+              If you outgrow your seats, deactivate a user to free one up, or get in touch and we'll add more. Once
+              a paid license is active, your seat count holds at what you've licensed — unlike the trial, there's no
+              grace-period buffer, so it's worth sizing it with a little room to grow.
             </p>
           </div>
         </section>

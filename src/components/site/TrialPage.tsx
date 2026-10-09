@@ -5,7 +5,6 @@ import {
   ArrowRight,
   Check,
   Loader2,
-  MonitorDown,
   Server,
   Laptop,
   Download,
@@ -48,7 +47,7 @@ function validate(f: Fields) {
   return e;
 }
 
-function TrialForm({ warning, kind }: { warning: string; kind: "m3" | "recruitlite" }) {
+function TrialForm({ kind }: { kind: "m3" | "recruitlite" }) {
   const send = useServerFn(submitTrialRequest);
   const [fields, setFields] = useState<Fields>(empty);
   const [errors, setErrors] = useState<Partial<Record<keyof Fields, string>>>({});
@@ -93,13 +92,9 @@ function TrialForm({ warning, kind }: { warning: string; kind: "m3" | "recruitli
   );
 
   return (
-    <div className="trial-form-column">
-      <div className="trial-form-head">
-        <span className="form-icon">
-          <MonitorDown size={22} strokeWidth={1.7} />
-        </span>
-        <span>Request a demo</span>
-      </div>
+    <div className="trial-form-wrap">
+      <h2 className="trial-form-heading">Request a demo</h2>
+      <div className="trial-form-column">
       {status === "sent" ? (
         <div className="trial-form trial-success" role="status">
           <Check size={22} />
@@ -132,12 +127,6 @@ function TrialForm({ warning, kind }: { warning: string; kind: "m3" | "recruitli
           </Button>
         </form>
       )}
-      <div className="warning-panel" role="note">
-        <div className="warning-title">
-          <AlertTriangle size={19} strokeWidth={1.8} />
-          <h2>Why Windows shows a warning</h2>
-        </div>
-        <p>{warning}</p>
       </div>
     </div>
   );
@@ -167,6 +156,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
             <>
               <div className="detail-section">
                 <h2>Download a trial</h2>
+                <div className="download-panel">
                 <div className="edition-list">
                   <div className="edition">
                     <Server size={23} strokeWidth={1.6} />
@@ -215,6 +205,14 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                     </div>
                   </div>
                 </div>
+                <div className="warning-panel" role="note">
+                  <div className="warning-title">
+                    <AlertTriangle size={19} strokeWidth={1.8} />
+                    <h2>Why Windows shows a warning</h2>
+                  </div>
+                  <p>{trial.warning}</p>
+                </div>
+                </div>
               </div>
               <div className="detail-section">
                 <h2>What's included</h2>
@@ -235,6 +233,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
             <>
               <div className="detail-section">
                 <h2>Download a trial</h2>
+                <div className="download-panel">
                 <p>
                   Windows 10 (build 19041 or later) or Windows 11, 8GB RAM, and 15–20GB of free disk space. The first
                   build takes 15 minutes or more and needs an internet connection — after that, RecruitLite runs
@@ -268,6 +267,14 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                     </div>
                   </div>
                 </div>
+                <div className="warning-panel" role="note">
+                  <div className="warning-title">
+                    <AlertTriangle size={19} strokeWidth={1.8} />
+                    <h2>Why Windows shows a warning</h2>
+                  </div>
+                  <p>{trial.warning}</p>
+                </div>
+                </div>
               </div>
               <div className="detail-section">
                 <h2>What's included</h2>
@@ -284,7 +291,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
             <ArrowRight size={18} />
           </div>
         </div>
-        <TrialForm warning={trial.warning} kind={kind} />
+        <TrialForm kind={kind} />
       </section>
     </>
   );
