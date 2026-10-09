@@ -743,6 +743,16 @@
 .download-action {
   margin-top: 10px;
 }
+.offline-note {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted-foreground);
+}
+.offline-note a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .trial-cta-line {
   color: var(--primary);
   display: flex;

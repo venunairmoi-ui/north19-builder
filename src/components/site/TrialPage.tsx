@@ -16,6 +16,14 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { submitTrialRequest } from "@/lib/trial-request.functions";
 
+const RELEASE_BASE = "https://github.com/venunairmoi-ui/north19-builder/releases/download/installers-v1";
+const installers = {
+  m3Server: `${RELEASE_BASE}/AP3WayMatchSetup.exe`,
+  m3Personal: `${RELEASE_BASE}/AP3WayMatchSetup-Personal.exe`,
+  recruitlite: `${RELEASE_BASE}/RecruitLiteSetup.exe`,
+  recruitliteOffline: `${RELEASE_BASE}/RecruitLiteSetup-Offline.exe`,
+};
+
 const trials = {
   m3: {
     product: "M³",
@@ -167,6 +175,11 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                         the machine. A two-field setup wizard (admin email, optional AI key) and you're matching
                         invoices in minutes.
                       </p>
+                      <Button asChild variant="outline" size="download" className="download-action">
+                        <a href={installers.m3Server} download>
+                          <Download size={17} aria-hidden="true" /> Download Server installer (4.3 MB)
+                        </a>
+                      </Button>
                     </div>
                   </div>
                   <div className="edition">
@@ -174,12 +187,14 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                     <div>
                       <h3>Personal edition</h3>
                       <p>Single-user, SQLite, laptop-friendly. Same installer, same two-field setup.</p>
+                      <Button asChild variant="outline" size="download" className="download-action">
+                        <a href={installers.m3Personal} download>
+                          <Download size={17} aria-hidden="true" /> Download Personal installer (4.3 MB)
+                        </a>
+                      </Button>
                     </div>
                   </div>
                 </div>
-                <Button variant="outline" size="download" disabled className="download-action">
-                  <Download size={17} aria-hidden="true" /> Download installer — coming soon
-                </Button>
                 <div className="edition-list download-docs">
                   <div className="edition">
                     <FileText size={23} strokeWidth={1.6} />
@@ -240,9 +255,18 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                   entirely on your own machine. No separate Docker Desktop install required — the installer handles that
                   itself.
                 </p>
-                <Button variant="outline" size="download" disabled className="download-action">
-                  <Download size={17} aria-hidden="true" /> Download installer — coming soon
+                <Button asChild variant="outline" size="download" className="download-action">
+                  <a href={installers.recruitlite} download>
+                    <Download size={17} aria-hidden="true" /> Download installer (134 MB)
+                  </a>
                 </Button>
+                <p className="offline-note">
+                  No internet access at setup time?{" "}
+                  <a href={installers.recruitliteOffline} download>
+                    Download the offline installer instead (559 MB)
+                  </a>
+                  {" "}— same installer, with the first-build download bundled in up front.
+                </p>
                 <div className="edition-list download-docs">
                   <div className="edition">
                     <FileText size={23} strokeWidth={1.6} />
