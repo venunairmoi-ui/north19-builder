@@ -15,8 +15,12 @@ export const Route = createFileRoute("/recruitlite/faq")({
         content: "Answers about RecruitLite AI installation, candidate data, trial users, and licensed seats.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: "https://north19tech.com/recruitlite/faq" },
+      { property: "og:image", content: "https://north19tech.com/og-image.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://north19tech.com/og-image.png" },
     ],
+    links: [{ rel: "canonical", href: "https://north19tech.com/recruitlite/faq" }],
   }),
   component: () => <FaqPage product="recruitlite" />,
 });

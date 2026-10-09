@@ -15,8 +15,12 @@ export const Route = createFileRoute("/m3/faq")({
         content: "Answers about M³ installation, licensing, data security, ERP connections, and the trial.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: "https://north19tech.com/m3/faq" },
+      { property: "og:image", content: "https://north19tech.com/og-image.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://north19tech.com/og-image.png" },
     ],
+    links: [{ rel: "canonical", href: "https://north19tech.com/m3/faq" }],
   }),
   component: () => <FaqPage product="m3" />,
 });

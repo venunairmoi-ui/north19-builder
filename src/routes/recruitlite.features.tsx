@@ -17,8 +17,12 @@ export const Route = createFileRoute("/recruitlite/features")({
           "RecruitLite AI brings candidates, positions, interviews, offers, compensation, and AI-assisted recruiting onto your own infrastructure.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: "https://north19tech.com/recruitlite/features" },
+      { property: "og:image", content: "https://north19tech.com/og-image.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://north19tech.com/og-image.png" },
     ],
+    links: [{ rel: "canonical", href: "https://north19tech.com/recruitlite/features" }],
   }),
   component: () => <FeaturesPage product="recruitlite" />,
 });

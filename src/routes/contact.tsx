@@ -141,19 +141,23 @@ function ContactForm() {
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact -- North19" },
+      { title: "Contact — North19" },
       {
         name: "description",
-        content: "Reach North19 in Mumbai, India -- send a message or email us directly at venunair.moi@gmail.com.",
+        content: "Reach North19 in Mumbai, India — send a message or email us directly at venunair.moi@gmail.com.",
       },
-      { property: "og:title", content: "Contact -- North19" },
+      { property: "og:title", content: "Contact — North19" },
       {
         property: "og:description",
-        content: "Reach North19 in Mumbai, India -- send a message or email us directly.",
+        content: "Reach North19 in Mumbai, India — send a message or email us directly.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: "https://north19tech.com/contact" },
+      { property: "og:image", content: "https://north19tech.com/og-image.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://north19tech.com/og-image.png" },
     ],
+    links: [{ rel: "canonical", href: "https://north19tech.com/contact" }],
   }),
   component: () => (
     <div className="placeholder-page page-container">

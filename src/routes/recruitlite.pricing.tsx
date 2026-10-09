@@ -8,7 +8,10 @@ export const Route = createFileRoute("/recruitlite/pricing")({
     { property: "og:title", content: "RecruitLite AI Pricing — North19" },
     { property: "og:description", content: "Priced by active users, not features held hostage behind a tier. Try the full product first; talk pricing after." },
     { property: "og:type", content: "website" },
-    { name: "twitter:card", content: "summary" },
-  ] }),
+    { property: "og:url", content: "https://north19tech.com/recruitlite/pricing" },
+    { property: "og:image", content: "https://north19tech.com/og-image.png" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:image", content: "https://north19tech.com/og-image.png" },
+  ], links: [{ rel: "canonical", href: "https://north19tech.com/recruitlite/pricing" }] }),
   component: () => <PricingPage product="recruitlite" />,
 });

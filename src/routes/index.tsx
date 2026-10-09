@@ -18,8 +18,12 @@ export const Route = createFileRoute("/")({
           "North19 builds on-premise business applications for SMEs who don't want a SaaS subscription — or a cloud vendor holding their data.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: "https://north19tech.com/" },
+      { property: "og:image", content: "https://north19tech.com/og-image.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://north19tech.com/og-image.png" },
     ],
+    links: [{ rel: "canonical", href: "https://north19tech.com/" }],
   }),
   component: HomePage,
 });
@@ -56,7 +60,7 @@ function HomePage() {
         </div>
         <div className="page-container products-grid">
           <Link to="/m3" className="product-tile product-tile-m3">
-            <div className="product-browser" aria-label="M³ product screenshot placeholder">
+            <div className="product-browser" aria-label="M³ product screenshot">
               <div className="browser-bar">
                 <span className="browser-dots" aria-hidden="true">
                   <i />
@@ -65,10 +69,13 @@ function HomePage() {
                 </span>
                 <span>LIVE WORKSPACE</span>
               </div>
-              <div
-                className="screenshot-placeholder screenshot-placeholder-m3"
-                style={{ backgroundImage: "url(/m3_live.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}
-              ></div>
+              <div className="screenshot-placeholder screenshot-placeholder-m3">
+                <img
+                  src="/m3_live.jpg"
+                  alt="M³ three-way invoice matching dashboard showing invoices matched against purchase orders and goods receipts"
+                  style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center" }}
+                />
+              </div>
             </div>
             <div className="tile-copy">
               <span className="product-tag">INVOICE MATCHING</span>
@@ -80,7 +87,7 @@ function HomePage() {
             </div>
           </Link>
           <Link to="/recruitlite" className="product-tile product-tile-recruit">
-            <div className="product-browser" aria-label="RecruitLite AI product screenshot placeholder">
+            <div className="product-browser" aria-label="RecruitLite AI product screenshot">
               <div className="browser-bar">
                 <span className="browser-dots" aria-hidden="true">
                   <i />
@@ -89,10 +96,13 @@ function HomePage() {
                 </span>
                 <span>LIVE WORKSPACE</span>
               </div>
-              <div
-                className="screenshot-placeholder screenshot-placeholder-recruit"
-                style={{ backgroundImage: "url(/rec_live.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}
-              ></div>
+              <div className="screenshot-placeholder screenshot-placeholder-recruit">
+                <img
+                  src="/rec_live.jpg"
+                  alt="RecruitLite AI recruiting dashboard showing candidates, open positions, and the hiring pipeline"
+                  style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center" }}
+                />
+              </div>
             </div>
             <div className="tile-copy">
               <span className="product-tag">HIRING</span>

@@ -91,6 +91,26 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "North19",
+          url: "https://north19tech.com",
+          logo: "https://north19tech.com/favicon.svg",
+          description:
+            "North19 builds on-premise business applications for SMEs who don't want a SaaS subscription or a cloud vendor holding their data.",
+          email: "info@north19tech.com",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Mumbai",
+            addressCountry: "IN",
+          },
+        }),
+      },
+    ],
   }),
   shellComponent: RootShell,
   component: RootComponent,

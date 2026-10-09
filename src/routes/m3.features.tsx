@@ -17,8 +17,12 @@ export const Route = createFileRoute("/m3/features")({
           "M³ checks invoices against purchase orders and goods receipts, reads invoices with your choice of AI, and works with your ERP on your own infrastructure.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: "https://north19tech.com/m3/features" },
+      { property: "og:image", content: "https://north19tech.com/og-image.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://north19tech.com/og-image.png" },
     ],
+    links: [{ rel: "canonical", href: "https://north19tech.com/m3/features" }],
   }),
   component: () => <FeaturesPage product="m3" />,
 });

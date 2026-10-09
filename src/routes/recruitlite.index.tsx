@@ -17,7 +17,26 @@ export const Route = createFileRoute("/recruitlite/")({
           "Run the full hire pipeline — sourcing to offer — without putting resumes and compensation data in someone else's cloud.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: "https://north19tech.com/recruitlite" },
+      { property: "og:image", content: "https://north19tech.com/og-image.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://north19tech.com/og-image.png" },
+    ],
+    links: [{ rel: "canonical", href: "https://north19tech.com/recruitlite" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          name: "RecruitLite AI",
+          applicationCategory: "BusinessApplication",
+          operatingSystem: "Windows",
+          description:
+            "Run the full hire pipeline — sourcing to offer — without putting resumes and compensation data in someone else's cloud.",
+          url: "https://north19tech.com/recruitlite",
+        }),
+      },
     ],
   }),
   component: () => <ProductLanding product="recruitlite" />,
