@@ -615,6 +615,40 @@
   font-size: 19px;
   margin-bottom: 34px;
 }
+.legal-content {
+  max-width: 760px;
+  padding-bottom: 90px;
+}
+.legal-updated {
+  font-size: 13px;
+  color: var(--muted-foreground);
+  margin-bottom: 40px;
+}
+.legal-content h2 {
+  font-size: 23px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  margin: 44px 0 14px;
+}
+.legal-content section:first-of-type h2 {
+  margin-top: 0;
+}
+.legal-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin: 0 0 16px;
+}
+.legal-content ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 1.7;
+}
+.legal-content li {
+  margin-bottom: 8px;
+}
 .text-link {
   color: var(--primary);
   font-size: 14px;

@@ -40,7 +40,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
           <Link to="/" className="brand-link" aria-label="North19 home">
             <BrandMark />
           </Link>
-          {links && (
+          {links ? (
             <>
               <span className="header-divider" aria-hidden="true" />
               <Link to={links.home} className="header-product">
@@ -66,15 +66,25 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
                 </Link>
               </Button>
             </>
+          ) : (
+            <nav className="header-nav" aria-label="North19 navigation">
+              <Link to="/contact" activeProps={{ className: "active" }}>
+                Contact
+              </Link>
+            </nav>
           )}
         </div>
-        {links && (
+        {links ? (
           <nav className="mobile-product-nav" aria-label={`${name} navigation`}>
             <Link to={links.home}>{name}</Link>
             <Link to={links.features}>Features</Link>
             <Link to={links.security}>Security</Link>
             <Link to={links.pricing}>Pricing</Link>
             <Link to={links.faq}>FAQ</Link>
+          </nav>
+        ) : (
+          <nav className="mobile-product-nav" aria-label="North19 navigation">
+            <Link to="/contact">Contact</Link>
           </nav>
         )}
       </header>
@@ -109,7 +119,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
             <span aria-hidden="true" className="footer-bottom-sep">
               ·
             </span>
-            <a href="mailto:venunair.moi@gmail.com">venunair.moi@gmail.com</a>
+            <a href="mailto:info@north19tech.com">info@north19tech.com</a>
           </div>
         </div>
       </footer>

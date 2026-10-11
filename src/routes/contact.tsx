@@ -144,7 +144,7 @@ export const Route = createFileRoute("/contact")({
       { title: "Contact — North19" },
       {
         name: "description",
-        content: "Reach North19 in Mumbai, India — send a message or email us directly at venunair.moi@gmail.com.",
+        content: "Reach North19 in Mumbai, India — send a message or email us directly at info@north19tech.com.",
       },
       { property: "og:title", content: "Contact — North19" },
       {
@@ -168,8 +168,8 @@ export const Route = createFileRoute("/contact")({
       <h1>Contact</h1>
       <p className="placeholder-message">
         We're based in Mumbai, India. Send a message using the form below, or email us directly at{" "}
-        <a className="contact-mail" href="mailto:venunair.moi@gmail.com">
-          venunair.moi@gmail.com
+        <a className="contact-mail" href="mailto:info@north19tech.com">
+          info@north19tech.com
         </a>
         . We reply within one business day.
       </p>
