@@ -24,6 +24,13 @@ const installers = {
   recruitliteOffline: `${RELEASE_BASE}/RecruitLiteSetup-Offline.exe`,
 };
 
+const docs = {
+  m3MinReqs: "/documents/M3-Minimum-Requirements.pdf",
+  m3Manual: "/documents/M3-User-Manual.pdf",
+  recruitliteMinReqs: "/documents/RecruitLite-AI-Minimum-Requirements.pdf",
+  recruitliteManual: "/documents/RecruitLite-AI-User-Manual.pdf",
+};
+
 const trials = {
   m3: {
     product: "M³",
@@ -204,8 +211,10 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                         What your server or laptop needs before you install — OS, RAM, disk space, and Docker
                         prerequisites.
                       </p>
-                      <Button variant="outline" size="download" disabled className="download-action">
-                        <Download size={17} aria-hidden="true" /> Download PDF — coming soon
+                      <Button asChild variant="outline" size="download" className="download-action">
+                        <a href={docs.m3MinReqs} download>
+                          <Download size={17} aria-hidden="true" /> Download PDF
+                        </a>
                       </Button>
                     </div>
                   </div>
@@ -214,8 +223,10 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                     <div>
                       <h3>User manual</h3>
                       <p>Setup wizard walkthrough, ERP connector configuration, and day-to-day matching workflow.</p>
-                      <Button variant="outline" size="download" disabled className="download-action">
-                        <Download size={17} aria-hidden="true" /> Download PDF — coming soon
+                      <Button asChild variant="outline" size="download" className="download-action">
+                        <a href={docs.m3Manual} download>
+                          <Download size={17} aria-hidden="true" /> Download PDF
+                        </a>
                       </Button>
                     </div>
                   </div>
@@ -275,8 +286,10 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                       <p>
                         Windows 10/11, 8GB RAM, 15–20GB free disk space, and an internet connection for the first build.
                       </p>
-                      <Button variant="outline" size="download" disabled className="download-action">
-                        <Download size={17} aria-hidden="true" /> Download PDF — coming soon
+                      <Button asChild variant="outline" size="download" className="download-action">
+                        <a href={docs.recruitliteMinReqs} download>
+                          <Download size={17} aria-hidden="true" /> Download PDF
+                        </a>
                       </Button>
                     </div>
                   </div>
@@ -285,8 +298,10 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                     <div>
                       <h3>User manual</h3>
                       <p>Company registration, CORE feature walkthrough, and day-to-day hiring workflow.</p>
-                      <Button variant="outline" size="download" disabled className="download-action">
-                        <Download size={17} aria-hidden="true" /> Download PDF — coming soon
+                      <Button asChild variant="outline" size="download" className="download-action">
+                        <a href={docs.recruitliteManual} download>
+                          <Download size={17} aria-hidden="true" /> Download PDF
+                        </a>
                       </Button>
                     </div>
                   </div>
