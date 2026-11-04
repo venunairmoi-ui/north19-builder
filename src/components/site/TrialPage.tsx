@@ -284,7 +284,7 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                     <div>
                       <h3>Minimum requirements</h3>
                       <p>
-                        Windows 10/11, 8GB RAM, 15–20GB free disk space, and an internet connection for the first build.
+                        Windows 10/11, 8GB RAM, 15–20GB free disk space, and an internet connection for the first build (not needed if you use the offline installer below).
                       </p>
                       <Button asChild variant="outline" size="download" className="download-action">
                         <a href={docs.recruitliteMinReqs} download>
