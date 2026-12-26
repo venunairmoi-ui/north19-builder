@@ -68,6 +68,9 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
             </>
           ) : (
             <nav className="header-nav" aria-label="North19 navigation">
+              <Link to="/about" activeProps={{ className: "active" }}>
+                About
+              </Link>
               <Link to="/contact" activeProps={{ className: "active" }}>
                 Contact
               </Link>
@@ -84,6 +87,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
           </nav>
         ) : (
           <nav className="mobile-product-nav" aria-label="North19 navigation">
+            <Link to="/about">About</Link>
             <Link to="/contact">Contact</Link>
           </nav>
         )}
@@ -104,6 +108,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
               </div>
               <div>
                 <span className="footer-heading">North19</span>
+                <Link to="/about">About</Link>
                 <Link to="/privacy">Privacy</Link>
                 <Link to="/terms">Terms</Link>
                 <Link to="/contact">Contact</Link>
