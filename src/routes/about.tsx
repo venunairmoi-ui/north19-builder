@@ -3,7 +3,7 @@ import { ArrowLeft } from "lucide-react";
 
 const title = "About — North19";
 const description =
-  "North19 builds on-premise business applications for SMEs, run on infrastructure you control. Based in Mumbai, India.";
+  "Custom applications, technology consulting and advisory, and on-premise business software. Based in Mumbai, India.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -32,19 +32,38 @@ function AboutPage() {
       </div>
       <h1>About North19</h1>
       <p className="placeholder-message">
-        North19 builds on-premise business applications for SMEs who don't want a SaaS subscription
-        — or a cloud vendor holding their data.
+        North19 helps organisations put technology to work, through consulting and advisory services
+        and our own on-premise business applications.
       </p>
       <div className="legal-content">
         <section>
-          <h2>Software that runs where you decide</h2>
+          <h2>What we can do for you</h2>
           <p>
-            Our products are installed on your own server or machine, not rented as a cloud service.
-            Nothing leaves your network by default, and nothing has to.
+            Backed by 30+ years of enterprise IT leadership, we take on work from diagnosis to
+            delivered result.
           </p>
+          <ul>
+            <li>
+              <strong>Custom applications:</strong> building applications customised to your
+              business.
+            </li>
+            <li>
+              <strong>Digital transformation:</strong> redesigning business processes and the
+              technology behind them.
+            </li>
+            <li>
+              <strong>AI strategy and technology advisory:</strong> independent counsel on AI,
+              technology due diligence and governance, including second opinions on large technology
+              investments.
+            </li>
+            <li>
+              <strong>IT strategy and cost:</strong> technology roadmaps, enterprise architecture,
+              vendor and infrastructure management, and IT cost optimisation.
+            </li>
+          </ul>
         </section>
         <section>
-          <h2>What we build</h2>
+          <h2>What we've already built</h2>
           <ul>
             <li>
               <Link to="/m3" className="contact-mail">
@@ -59,6 +78,13 @@ function AboutPage() {
               : run your full hire pipeline without putting candidate data in someone else's cloud.
             </li>
           </ul>
+        </section>
+        <section>
+          <h2>Software that runs where you decide</h2>
+          <p>
+            Our products are installed on your own server or machine, not rented as a cloud service.
+            Nothing leaves your network by default, and nothing has to.
+          </p>
         </section>
         <section>
           <h2>Try it before you talk to us</h2>
