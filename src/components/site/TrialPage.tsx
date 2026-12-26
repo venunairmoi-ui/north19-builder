@@ -16,7 +16,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { submitTrialRequest } from "@/lib/trial-request.functions";
 
-const RELEASE_BASE = "https://github.com/venunairmoi-ui/north19-builder/releases/download/installers-v1";
+const RELEASE_BASE = "https://github.com/venunairmoi-ui/north19-builder/releases/download/installers-v2";
 const installers = {
   m3Server: `${RELEASE_BASE}/AP3WayMatchSetup.exe`,
   m3Personal: `${RELEASE_BASE}/AP3WayMatchSetup-Personal.exe`,
@@ -268,13 +268,13 @@ export function TrialPage({ kind }: { kind: "m3" | "recruitlite" }) {
                 </p>
                 <Button asChild variant="outline" size="download" className="download-action">
                   <a href={installers.recruitlite} download>
-                    <Download size={17} aria-hidden="true" /> Download installer (134 MB)
+                    <Download size={17} aria-hidden="true" /> Download installer (133 MB)
                   </a>
                 </Button>
                 <p className="offline-note">
                   No internet access at setup time?{" "}
                   <a href={installers.recruitliteOffline} download>
-                    Download the offline installer instead (559 MB)
+                    Download the offline installer instead (594 MB)
                   </a>
                   {" "}— same installer, with the first-build download bundled in up front.
                 </p>
